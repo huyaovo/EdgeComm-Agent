@@ -1,0 +1,5 @@
+# EdgeComm-Agent 云端依赖
+# 安装命令：pip install -r requirements.txt
+
+paho-mqtt>=1.6.1
+（内容由AI生成，仅供参考）
